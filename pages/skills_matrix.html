@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skills Matrix - Thirupathi Portfolio</title>
+    <meta name="description" content="Interactive visualization of technical and soft skills - Comprehensive skill assessment showcasing full-stack development expertise and collaborative abilities." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fthirupathi6633back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="font-inter bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm border-b border-surface-200 transition-all duration-300">
+        <div class="container-max">
+            <div class="flex items-center justify-between py-4 px-4 sm:px-6 lg:px-8">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">T</span>
+                    </div>
+                    <span class="text-xl font-bold text-primary">Thirupathi</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="hero_landing_zone.html" class="text-text-secondary hover:text-primary transition-colors duration-200">Home</a>
+                    <a href="about_ecosystem.html" class="text-text-secondary hover:text-primary transition-colors duration-200">About</a>
+                    <a href="skills_matrix.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Skills</a>
+                    <a href="project_showcase.html" class="text-text-secondary hover:text-primary transition-colors duration-200">Projects</a>
+                    <a href="certification_gallery.html" class="text-text-secondary hover:text-primary transition-colors duration-200">Certifications</a>
+                    <a href="connection_hub.html" class="btn-primary">Connect</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-surface-100 transition-colors duration-200">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation Menu -->
+            <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-surface-200">
+                <div class="px-4 py-4 space-y-4">
+                    <a href="hero_landing_zone.html" class="block text-text-secondary hover:text-primary transition-colors duration-200">Home</a>
+                    <a href="about_ecosystem.html" class="block text-text-secondary hover:text-primary transition-colors duration-200">About</a>
+                    <a href="skills_matrix.html" class="block text-primary font-semibold">Skills</a>
+                    <a href="project_showcase.html" class="block text-text-secondary hover:text-primary transition-colors duration-200">Projects</a>
+                    <a href="certification_gallery.html" class="block text-text-secondary hover:text-primary transition-colors duration-200">Certifications</a>
+                    <a href="connection_hub.html" class="block btn-primary text-center">Connect</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-24 pb-16 bg-gradient-to-br from-primary-50 via-white to-secondary-50 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <svg class="w-full h-full" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#grid)"/>
+            </svg>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="absolute top-20 right-10 w-16 h-16 bg-gradient-to-br from-accent-300 to-accent-500 rounded-full opacity-20 animate-bounce-gentle"></div>
+        <div class="absolute bottom-20 left-16 w-12 h-12 bg-gradient-to-br from-secondary-300 to-secondary-500 rounded-lg opacity-20 animate-bounce-gentle" style="animation-delay: 1s;"></div>
+
+        <div class="container-max px-4 sm:px-6 lg:px-8">
+            <div class="text-center animate-fade-in">
+                <!-- Breadcrumb -->
+                <div class="inline-flex items-center px-4 py-2 bg-accent-50 text-accent-700 rounded-full text-sm font-medium mb-6">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                    </svg>
+                    Technical Competency Assessment
+                </div>
+
+                <!-- Main Heading -->
+                <h1 class="hero-title text-text-primary mb-6 animate-slide-up" style="animation-delay: 0.2s;">
+                    <span class="text-gradient">Skills Matrix</span>
+                    <br />
+                    <span class="text-2xl sm:text-3xl lg:text-4xl font-normal text-text-secondary">Interactive Visualization of Technical Expertise</span>
+                </h1>
+
+                <!-- Description -->
+                <p class="text-lg sm:text-xl text-text-secondary mb-8 max-w-3xl mx-auto leading-relaxed animate-slide-up" style="animation-delay: 0.4s;">
+                    Comprehensive skill assessment showcasing full-stack development expertise, collaborative abilities, and continuous learning journey. 
+                    <span class="text-primary font-medium">Proficiency levels validated through real-world project experience.</span>
+                </p>
+
+                <!-- Quick Stats -->
+                <div class="flex flex-wrap justify-center gap-6 mb-12 animate-slide-up" style="animation-delay: 0.6s;">
+                    <div class="flex items-center space-x-2 bg-white px-6 py-3 rounded-lg shadow-soft">
+                        <svg class="w-6 h-6 text-primary-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="font-semibold text-text-primary">15+ Technologies</span>
+                    </div>
+                    <div class="flex items-center space-x-2 bg-white px-6 py-3 rounded-lg shadow-soft">
+                        <svg class="w-6 h-6 text-secondary-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zm0 4a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zm8 0a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1h-6a1 1 0 01-1-1v-6z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="font-semibold text-text-primary">Full-Stack Proficiency</span>
+                    </div>
+                    <div class="flex items-center space-x-2 bg-white px-6 py-3 rounded-lg shadow-soft">
+                        <svg class="w-6 h-6 text-accent-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="font-semibold text-text-primary">Continuous Learning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="py-16 bg-white">
+        <div class="container-max px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-text-primary">Technical Skills</h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">Core technologies and frameworks with proficiency levels based on real-world project experience and continuous practice.</p>
+            </div>
+
+            <!-- Skills Grid -->
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Frontend Development -->
+                <div class="skill-category" data-category="frontend">
+                    <div class="flex items-center space-x-3 mb-8">
+                        <div class="w-12 h-12 bg-gradient-to-br from-primary to-primary-600 rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                            </svg>
+                        </div>
+                        <h3 class="subsection-title text-text-primary mb-0">Frontend Development</h3>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- React -->
+                        <div class="skill-item">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex items-center space-x-3">
+                                    <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="React" class="w-8 h-8 rounded object-cover" onerror="this.src='https://images.pexels.com/photos/11035380/pexels-photo-11035380.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <span class="font-semibold text-text-primary">React.js</span>
+                                </div>
+                                <span class="text-sm font-medium text-primary">90%</span>
+                            </div>
+                            <div class="w-full bg-surface-200 rounded-full h-2">
+                                <div class="skill-bar bg-gradient-to-r from-primary to-primary-600 h-2 rounded-full" data-width="90"></div>
+                            </div>
+                            <p class="text-sm text-text-secondary mt-2">Advanced component architecture, hooks, context API, and performance optimization</p>
+                        </div>
+
+                        <!-- JavaScript -->
+                        <div class="skill-item">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex items-center space-x-3">
+                                    <img src="https://images.unsplash.com/photo-1627398242454-45a1465c2479?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="JavaScript" class="w-8 h-8 rounded object-cover" onerror="this.src='https://images.pixabay.com/photo/2015/04/23/17/41/javascript-736400_1280.png'; this.onerror=null;" />
+                                    <span class="font-semibold text-text-primary">JavaScript (ES6+)</span>
+                                </div>
+                                <span class="text-sm font-medium text-primary">95%</span>
+                            </div>
+                            <div class="w-full bg-surface-200 rounded-full h-2">
+                                <div class="skill-bar bg-gradient-to-r from-primary to-primary-600 h-2 rounded-full" data-width="95"></div>
+                            </div>
+                            <p class="text-sm text-text-secondary mt-2">Modern ES6+ features, async/await, promises, and functional programming</p>
+                        </div>
+
+                        <!-- HTML/CSS -->
+                        <div class="skill-item">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex items-center space-x-3">
+                                    <img src="https://images.unsplash.com/photo-1621839673705-6617adf9e890?q=80&w=2032&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="HTML CSS" class="w-8 h-8 rounded object-cover" onerror="this.src='https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <span class="font-semibold text-text-primary">HTML5 & CSS3</span>
+                                </div>
+                                <span class="text-sm font-medium text-primary">92%</span>
+                            </div>
+                            <div class="w-full bg-surface-200 rounded-full h-2">
+                                <div class="skill-bar bg-gradient-to-r from-primary to-primary-600 h-2 rounded-full" data-width="92"></div>
+                            </div>
+                            <p class="text-sm text-text-secondary mt-2">Semantic markup, CSS Grid, Flexbox, animations, and responsive design</p>
+                        </div>
+
+                        <!-- Tailwind CSS -->
+                        <div class="skill-item">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex items-center space-x-3">
+                                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tailwind CSS" class="w-8 h-8 rounded object-cover" onerror="this.src='https://images.pixabay.com/photo/2017/08/05/11/16/logo-2582748_1280.png'; this.onerror=null;" />
+                                    <span class="font-semibold text-text-primary">Tailwind CSS</span>
+                                </div>
+                                <span class="text-sm font-medium text-primary">88%</span>
+                            </div>
+                            <div class="w-full bg-surface-200 rounded-full h-2">
+                                <div class="skill-bar bg-gradient-to-r from-primary to-primary-600 h-2 rounded-full" data-width="88"></div>
+                            </div>
+                            <p class="text-sm text-text-secondary mt-2">Utility-first CSS framework, custom configurations, and component design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend Development -->
+                <div class="skill-category" data-category="backend">
+                    <div class="flex items-center space-x-3 mb-8">
+                        <div class="w-12 h-12 bg-gradient-to-br from-secondary to-secondary-600 rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"/>
+                            </svg>
+                        </div>
+                        <h3 class="subsection-title text-text-primary mb-0">Backend Development</h3>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- Node.js -->
+                        <div class="skill-item">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex items-center space-x-3">
+                                    <img src="https://images.unsplash.com/photo-1618477388954-7852f32655ec?q=80&w=2064&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Node.js" class="w-8 h-8 rounded object-cover" onerror="this.src='https://images.pexels.com/photos/11035471/pexels-photo-11035471.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <span class="font-semibold text-text-primary">Node.js</span>
+                                </div>
+                                <span class="text-sm font-medium text-secondary">85%</span>
+                            </div>
+                            <div class="w-full bg-surface-200 rounded-full h-2">
+                                <div class="skill-bar bg-gradient-to-r from-secondary to-secondary-600 h-2 rounded-full" data-width="85"></div>
+                            </div>
+                            <p class="text-sm text-text-secondary mt-2">Server-side JavaScript, Express.js, middleware, and API development</p>
+                        </div>
+
+                        <!-- Python -->
+                        <div class="skill-item">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex items-center space-x-3">
+                                    <img src="https://images.unsplash.com/photo-1526379879527-8559ecfcaec0?q=80&w=2064&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Python" class="w-8 h-8 rounded object-cover" onerror="this.src='https://images.pixabay.com/photo/2013/07/13/10/07/man-156584_1280.png'; this.onerror=null;" />
+                                    <span class="font-semibold text-text-primary">Python</span>
+                                </div>
+                                <span class="text-sm font-medium text-secondary">80%</span>
+                            </div>
+                            <div class="w-full bg-surface-200 rounded-full h-2">
+                                <div class="skill-bar bg-gradient-to-r from-secondary to-secondary-600 h-2 rounded-full" data-width="80"></div>
+                            </div>
+                            <p class="text-sm text-text-secondary mt-2">Django, Flask, data analysis, automation scripts, and API integration</p>
+                        </div>
+
+                        <!-- Database -->
+                        <div class="skill-item">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex items-center space-x-3">
+                                    <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?q=80&w=2021&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Database" class="w-8 h-8 rounded object-cover" onerror="this.src='https://images.pexels.com/photos/590020/pexels-photo-590020.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <span class="font-semibold text-text-primary">Database Management</span>
+                                </div>
+                                <span class="text-sm font-medium text-secondary">82%</span>
+                            </div>
+                            <div class="w-full bg-surface-200 rounded-full h-2">
+                                <div class="skill-bar bg-gradient-to-r from-secondary to-secondary-600 h-2 rounded-full" data-width="82"></div>
+                            </div>
+                            <p class="text-sm text-text-secondary mt-2">MySQL, PostgreSQL, MongoDB, database design, and query optimization</p>
+                        </div>
+
+                        <!-- Cloud Services -->
+                        <div class="skill-item">
+                            <div class="flex justify-between items-center mb-2">
+                                <div class="flex items-center space-x-3">
+                                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Cloud Services" class="w-8 h-8 rounded object-cover" onerror="this.src='https://images.pixabay.com/photo/2016/12/28/09/36/web-1935737_1280.png'; this.onerror=null;" />
+                                    <span class="font-semibold text-text-primary">Cloud Services</span>
+                                </div>
+                                <span class="text-sm font-medium text-secondary">75%</span>
+                            </div>
+                            <div class="w-full bg-surface-200 rounded-full h-2">
+                                <div class="skill-bar bg-gradient-to-r from-secondary to-secondary-600 h-2 rounded-full" data-width="75"></div>
+                            </div>
+                            <p class="text-sm text-text-secondary mt-2">AWS, Azure, deployment strategies, and cloud architecture basics</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools & Technologies Section -->
+    <section class="py-16 bg-surface-50">
+        <div class="container-max px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-text-primary">Tools & Technologies</h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">Development tools, version control, and technologies that enhance productivity and collaboration.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Development Tools -->
+                <div class="tool-category">
+                    <div class="card text-center group hover:shadow-card-hover transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="w-16 h-16 bg-gradient-to-br from-accent to-accent-600 rounded-lg flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-text-primary mb-3">Development</h3>
+                        <div class="space-y-2 text-sm text-text-secondary">
+                            <div class="flex justify-between">
+                                <span>VS Code</span>
+                                <span class="text-accent font-medium">Expert</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Git & GitHub</span>
+                                <span class="text-accent font-medium">Advanced</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Terminal/CLI</span>
+                                <span class="text-accent font-medium">Advanced</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Postman</span>
+                                <span class="text-accent font-medium">Proficient</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design Tools -->
+                <div class="tool-category">
+                    <div class="card text-center group hover:shadow-card-hover transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="w-16 h-16 bg-gradient-to-br from-primary to-primary-600 rounded-lg flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4h4a2 2 0 002-2V5z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-text-primary mb-3">Design</h3>
+                        <div class="space-y-2 text-sm text-text-secondary">
+                            <div class="flex justify-between">
+                                <span>Figma</span>
+                                <span class="text-primary font-medium">Advanced</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Adobe XD</span>
+                                <span class="text-primary font-medium">Proficient</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Canva</span>
+                                <span class="text-primary font-medium">Advanced</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Wireframing</span>
+                                <span class="text-primary font-medium">Proficient</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testing & Deployment -->
+                <div class="tool-category">
+                    <div class="card text-center group hover:shadow-card-hover transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="w-16 h-16 bg-gradient-to-br from-secondary to-secondary-600 rounded-lg flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-text-primary mb-3">Testing & Deploy</h3>
+                        <div class="space-y-2 text-sm text-text-secondary">
+                            <div class="flex justify-between">
+                                <span>Jest</span>
+                                <span class="text-secondary font-medium">Proficient</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Netlify</span>
+                                <span class="text-secondary font-medium">Advanced</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Vercel</span>
+                                <span class="text-secondary font-medium">Advanced</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Docker</span>
+                                <span class="text-secondary font-medium">Learning</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Management -->
+                <div class="tool-category">
+                    <div class="card text-center group hover:shadow-card-hover transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="w-16 h-16 bg-gradient-to-br from-accent-400 to-accent-600 rounded-lg flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-text-primary mb-3">Collaboration</h3>
+                        <div class="space-y-2 text-sm text-text-secondary">
+                            <div class="flex justify-between">
+                                <span>Slack</span>
+                                <span class="text-accent font-medium">Advanced</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Trello</span>
+                                <span class="text-accent font-medium">Advanced</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Notion</span>
+                                <span class="text-accent font-medium">Proficient</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Agile/Scrum</span>
+                                <span class="text-accent font-medium">Proficient</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soft Skills Section -->
+    <section class="py-16 bg-white">
+        <div class="container-max px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-text-primary">Soft Skills & Competencies</h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">Essential collaborative abilities and professional competencies that drive successful project outcomes.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Communication -->
+                <div class="soft-skill-card">
+                    <div class="card text-center group hover:shadow-card-hover transition-all duration-300">
+                        <div class="relative mb-6">
+                            <div class="w-24 h-24 mx-auto">
+                                <svg class="w-full h-full transform rotate-0" viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="#e2e8f0" stroke-width="8"/>
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="url(#gradient1)" stroke-width="8" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="28.3" class="skill-circle" data-percentage="90">
+                                        <defs>
+                                            <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                <stop offset="0%" style="stop-color:#3182ce"/>
+                                                <stop offset="100%" style="stop-color:#2c5282"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </circle>
+                                </svg>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <span class="text-2xl font-bold text-primary">90%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Communication</h3>
+                        <p class="text-text-secondary text-sm mb-4">Clear technical documentation, client presentations, and cross-functional team collaboration</p>
+                        <div class="flex flex-wrap gap-2 justify-center">
+                            <span class="px-3 py-1 bg-primary-50 text-primary text-xs rounded-full">Technical Writing</span>
+                            <span class="px-3 py-1 bg-primary-50 text-primary text-xs rounded-full">Presentations</span>
+                            <span class="px-3 py-1 bg-primary-50 text-primary text-xs rounded-full">Client Relations</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Problem Solving -->
+                <div class="soft-skill-card">
+                    <div class="card text-center group hover:shadow-card-hover transition-all duration-300">
+                        <div class="relative mb-6">
+                            <div class="w-24 h-24 mx-auto">
+                                <svg class="w-full h-full transform rotate-0" viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="#e2e8f0" stroke-width="8"/>
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="url(#gradient2)" stroke-width="8" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="14.15" class="skill-circle" data-percentage="95">
+                                        <defs>
+                                            <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                <stop offset="0%" style="stop-color:#38a169"/>
+                                                <stop offset="100%" style="stop-color:#2f855a"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </circle>
+                                </svg>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <span class="text-2xl font-bold text-accent">95%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Problem Solving</h3>
+                        <p class="text-text-secondary text-sm mb-4">Analytical thinking, debugging complex issues, and innovative solution development</p>
+                        <div class="flex flex-wrap gap-2 justify-center">
+                            <span class="px-3 py-1 bg-accent-50 text-accent text-xs rounded-full">Debugging</span>
+                            <span class="px-3 py-1 bg-accent-50 text-accent text-xs rounded-full">Analysis</span>
+                            <span class="px-3 py-1 bg-accent-50 text-accent text-xs rounded-full">Innovation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Collaboration -->
+                <div class="soft-skill-card">
+                    <div class="card text-center group hover:shadow-card-hover transition-all duration-300">
+                        <div class="relative mb-6">
+                            <div class="w-24 h-24 mx-auto">
+                                <svg class="w-full h-full transform rotate-0" viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="#e2e8f0" stroke-width="8"/>
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="url(#gradient3)" stroke-width="8" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="39.62" class="skill-circle" data-percentage="86">
+                                        <defs>
+                                            <linearGradient id="gradient3" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                <stop offset="0%" style="stop-color:#3182ce"/>
+                                                <stop offset="100%" style="stop-color:#2a4365"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </circle>
+                                </svg>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <span class="text-2xl font-bold text-secondary">86%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Team Collaboration</h3>
+                        <p class="text-text-secondary text-sm mb-4">Agile methodologies, code reviews, and cross-functional project coordination</p>
+                        <div class="flex flex-wrap gap-2 justify-center">
+                            <span class="px-3 py-1 bg-secondary-50 text-secondary text-xs rounded-full">Agile/Scrum</span>
+                            <span class="px-3 py-1 bg-secondary-50 text-secondary text-xs rounded-full">Code Review</span>
+                            <span class="px-3 py-1 bg-secondary-50 text-secondary text-xs rounded-full">Mentoring</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Time Management -->
+                <div class="soft-skill-card">
+                    <div class="card text-center group hover:shadow-card-hover transition-all duration-300">
+                        <div class="relative mb-6">
+                            <div class="w-24 h-24 mx-auto">
+                                <svg class="w-full h-full transform rotate-0" viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="#e2e8f0" stroke-width="8"/>
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="url(#gradient4)" stroke-width="8" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="42.45" class="skill-circle" data-percentage="85">
+                                        <defs>
+                                            <linearGradient id="gradient4" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                <stop offset="0%" style="stop-color:#ed8936"/>
+                                                <stop offset="100%" style="stop-color:#dd6b20"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </circle>
+                                </svg>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <span class="text-2xl font-bold text-warning">85%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Time Management</h3>
+                        <p class="text-text-secondary text-sm mb-4">Project planning, deadline management, and efficient task prioritization</p>
+                        <div class="flex flex-wrap gap-2 justify-center">
+                            <span class="px-3 py-1 bg-warning-50 text-warning text-xs rounded-full">Planning</span>
+                            <span class="px-3 py-1 bg-warning-50 text-warning text-xs rounded-full">Prioritization</span>
+                            <span class="px-3 py-1 bg-warning-50 text-warning text-xs rounded-full">Deadlines</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Adaptability -->
+                <div class="soft-skill-card">
+                    <div class="card text-center group hover:shadow-card-hover transition-all duration-300">
+                        <div class="relative mb-6">
+                            <div class="w-24 h-24 mx-auto">
+                                <svg class="w-full h-full transform rotate-0" viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="#e2e8f0" stroke-width="8"/>
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="url(#gradient5)" stroke-width="8" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="31.13" class="skill-circle" data-percentage="89">
+                                        <defs>
+                                            <linearGradient id="gradient5" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                <stop offset="0%" style="stop-color:#38a169"/>
+                                                <stop offset="100%" style="stop-color:#276749"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </circle>
+                                </svg>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <span class="text-2xl font-bold text-accent">89%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Adaptability</h3>
+                        <p class="text-text-secondary text-sm mb-4">Learning new technologies, adapting to change, and continuous skill development</p>
+                        <div class="flex flex-wrap gap-2 justify-center">
+                            <span class="px-3 py-1 bg-accent-50 text-accent text-xs rounded-full">Learning</span>
+                            <span class="px-3 py-1 bg-accent-50 text-accent text-xs rounded-full">Flexibility</span>
+                            <span class="px-3 py-1 bg-accent-50 text-accent text-xs rounded-full">Growth</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leadership -->
+                <div class="soft-skill-card">
+                    <div class="card text-center group hover:shadow-card-hover transition-all duration-300">
+                        <div class="relative mb-6">
+                            <div class="w-24 h-24 mx-auto">
+                                <svg class="w-full h-full transform rotate-0" viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="#e2e8f0" stroke-width="8"/>
+                                    <circle cx="50" cy="50" r="45" fill="none" stroke="url(#gradient6)" stroke-width="8" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="48.11" class="skill-circle" data-percentage="83">
+                                        <defs>
+                                            <linearGradient id="gradient6" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                <stop offset="0%" style="stop-color:#3182ce"/>
+                                                <stop offset="100%" style="stop-color:#1a365d"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </circle>
+                                </svg>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <span class="text-2xl font-bold text-primary">83%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Leadership</h3>
+                        <p class="text-text-secondary text-sm mb-4">Project leadership, team guidance, and initiative-taking in challenging situations</p>
+                        <div class="flex flex-wrap gap-2 justify-center">
+                            <span class="px-3 py-1 bg-primary-50 text-primary text-xs rounded-full">Initiative</span>
+                            <span class="px-3 py-1 bg-primary-50 text-primary text-xs rounded-full">Guidance</span>
+                            <span class="px-3 py-1 bg-primary-50 text-primary text-xs rounded-full">Decision Making</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="py-16 bg-gradient-to-br from-primary to-primary-800 text-white">
+        <div class="container-max px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-6">Ready to Collaborate?</h2>
+                <p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
+                    Let's discuss how my technical skills and collaborative approach can contribute to your next project.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="project_showcase.html" class="bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-primary-50 transition-colors duration-300 inline-flex items-center justify-center">
+                        <span>View My Projects</span>
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                        </svg>
+                    </a>
+                    <a href="connection_hub.html" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-primary transition-all duration-300 inline-flex items-center justify-center">
+                        <span>Get In Touch</span>
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-8">
+        <div class="container-max px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-2 mb-4 md:mb-0">
+                    <div class="w-8 h-8 bg-gradient-to-br from-secondary to-accent rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold">T</span>
+                    </div>
+                    <span class="text-lg font-semibold">Thirupathi</span>
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-primary-200 text-sm">Building Digital Solutions That Matter</p>
+                    <p class="text-primary-300 text-xs mt-1">© 2025 Thirupathi. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Skill bar animations
+        const animateSkillBars = () => {
+            const skillBars = document.querySelectorAll('.skill-bar');
+            skillBars.forEach(bar => {
+                const width = bar.getAttribute('data-width');
+                bar.style.width = '0%';
+                setTimeout(() => {
+                    bar.style.width = width + '%';
+                    bar.style.transition = 'width 1.5s ease-out';
+                }, 200);
+            });
+        };
+
+        // Circular progress animations
+        const animateCircularProgress = () => {
+            const circles = document.querySelectorAll('.skill-circle');
+            circles.forEach(circle => {
+                const percentage = circle.getAttribute('data-percentage');
+                const circumference = 2 * Math.PI * 45; // radius = 45
+                const offset = circumference - (percentage / 100) * circumference;
+                
+                circle.style.strokeDashoffset = circumference;
+                setTimeout(() => {
+                    circle.style.strokeDashoffset = offset;
+                    circle.style.transition = 'stroke-dashoffset 2s ease-out';
+                }, 300);
+            });
+        };
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.3,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    if (entry.target.classList.contains('skill-category')) {
+                        entry.target.classList.add('animate-fade-in');
+                        // Trigger skill bar animations for this category
+                        const skillBars = entry.target.querySelectorAll('.skill-bar');
+                        skillBars.forEach(bar => {
+                            const width = bar.getAttribute('data-width');
+                            bar.style.width = '0%';
+                            setTimeout(() => {
+                                bar.style.width = width + '%';
+                                bar.style.transition = 'width 1.5s ease-out';
+                            }, 200);
+                        });
+                    }
+                    
+                    if (entry.target.classList.contains('tool-category')) {
+                        entry.target.classList.add('animate-scale-in');
+                    }
+                    
+                    if (entry.target.classList.contains('soft-skill-card')) {
+                        entry.target.classList.add('animate-fade-in');
+                        // Trigger circular progress animation
+                        const circle = entry.target.querySelector('.skill-circle');
+                        if (circle) {
+                            const percentage = circle.getAttribute('data-percentage');
+                            const circumference = 2 * Math.PI * 45;
+                            const offset = circumference - (percentage / 100) * circumference;
+                            
+                            circle.style.strokeDashoffset = circumference;
+                            setTimeout(() => {
+                                circle.style.strokeDashoffset = offset;
+                                circle.style.transition = 'stroke-dashoffset 2s ease-out';
+                            }, 300);
+                        }
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.skill-category, .tool-category, .soft-skill-card').forEach(element => {
+            observer.observe(element);
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-white/95');
+                nav.classList.remove('bg-white/90');
+            } else {
+                nav.classList.add('bg-white/90');
+                nav.classList.remove('bg-white/95');
+            }
+        });
+
+        // Hover effects for skill items
+        document.querySelectorAll('.skill-item').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateX(5px)';
+                this.style.transition = 'transform 0.2s ease-out';
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateX(0)';
+            });
+        });
+
+        // Interactive hover effects for tool categories
+        document.querySelectorAll('.tool-category .card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                const icon = this.querySelector('svg');
+                if (icon) {
+                    icon.style.transform = 'scale(1.1) rotate(5deg)';
+                    icon.style.transition = 'transform 0.3s ease-out';
+                }
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                const icon = this.querySelector('svg');
+                if (icon) {
+                    icon.style.transform = 'scale(1) rotate(0deg)';
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

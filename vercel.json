@@ -1,0 +1,56 @@
+{
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "buildCommand": "npm run build:css"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/home",
+      "dest": "/pages/hero_landing_zone.html"
+    },
+    {
+      "src": "/about",
+      "dest": "/pages/about_ecosystem.html"
+    },
+    {
+      "src": "/skills",
+      "dest": "/pages/skills_matrix.html"
+    },
+    {
+      "src": "/projects",
+      "dest": "/pages/project_showcase.html"
+    },
+    {
+      "src": "/certifications",
+      "dest": "/pages/certification_gallery.html"
+    },
+    {
+      "src": "/contact",
+      "dest": "/pages/connection_hub.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    }
+  ]
+}

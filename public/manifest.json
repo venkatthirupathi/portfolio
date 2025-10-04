@@ -1,0 +1,19 @@
+{
+  "name": "Thirupathi Venkat Portfolio",
+  "short_name": "Thirupathi Portfolio",
+  "description": "Professional portfolio showcasing development skills and projects",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a365d",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "16x16 32x32 48x48",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["portfolio", "developer", "professional"],
+  "lang": "en",
+  "orientation": "portrait-primary"
+}

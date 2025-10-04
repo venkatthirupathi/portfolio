@@ -1,0 +1,63 @@
+# Deployment Configuration for Netlify
+[build]
+  publish = "."
+  command = "npm run build:css"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "*.jpg"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[redirects]]
+  from = "/home"
+  to = "/pages/hero_landing_zone.html"
+  status = 301
+
+[[redirects]]
+  from = "/about"
+  to = "/pages/about_ecosystem.html"
+  status = 301
+
+[[redirects]]
+  from = "/skills"
+  to = "/pages/skills_matrix.html"
+  status = 301
+
+[[redirects]]
+  from = "/projects"
+  to = "/pages/project_showcase.html"
+  status = 301
+
+[[redirects]]
+  from = "/certifications"
+  to = "/pages/certification_gallery.html"
+  status = 301
+
+[[redirects]]
+  from = "/contact"
+  to = "/pages/connection_hub.html"
+  status = 301
